@@ -1,0 +1,9 @@
+# AutoRecap Studio - all licences allow commercial use
+faster-whisper==1.0.3
+ctranslate2>=4.0
+scenedetect[opencv]==0.6.4
+fastembed>=0.9.1
+onnxruntime>=1.20
+numpy>=1.24
+pillow>=10.0
+flask>=3.0
